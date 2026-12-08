@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-25",
+  "updated": "2026-12-08",
   "plans": [
     {
       "id": "9-foundations",
@@ -465,6 +465,68 @@
         "Kettlebell Press",
         "Kettlebell Swing",
         "Turkish Get-Up"
+      ]
+    },
+    {
+      "id": "kettlebell-beginner-1-foundations",
+      "name": "Kettlebell Beginner 1 · Foundations",
+      "summary": "PHASE 1 OF 2 — FOUNDATIONS. A first kettlebell plan for someone starting",
+      "series": "kettlebell-beginner",
+      "phase": 1,
+      "phase_of": 2,
+      "parallel": false,
+      "fallback": false,
+      "days": 3,
+      "weekdays": [
+        "mon",
+        "wed",
+        "fri"
+      ],
+      "file": "plans/kettlebell-beginner-1-foundations.md",
+      "exercises": [
+        "Bird Dog",
+        "Dead Bug",
+        "Kettlebell Box Squat",
+        "Kettlebell Deadlift",
+        "Kettlebell Floor Press",
+        "Kettlebell Glute Bridge",
+        "Kettlebell Half-kneeling Press",
+        "Kettlebell Row",
+        "Kettlebell Suitcase Carry",
+        "Kettlebell Suitcase Deadlift",
+        "Side Plank"
+      ]
+    },
+    {
+      "id": "kettlebell-beginner-2-first-swings",
+      "name": "Kettlebell Beginner 2 · First Swings",
+      "summary": "PHASE 2 OF 2 — FIRST SWINGS. The swing arrives, the squat leaves the chair,",
+      "series": "kettlebell-beginner",
+      "phase": 2,
+      "phase_of": 2,
+      "parallel": false,
+      "fallback": false,
+      "days": 3,
+      "weekdays": [
+        "mon",
+        "wed",
+        "fri"
+      ],
+      "file": "plans/kettlebell-beginner-2-first-swings.md",
+      "exercises": [
+        "Dead Bug",
+        "Goblet Squat",
+        "Kettlebell Dead-stop Swing",
+        "Kettlebell Floor Press",
+        "Kettlebell Press",
+        "Kettlebell Row",
+        "Kettlebell Single-leg Deadlift",
+        "Kettlebell Suitcase Carry",
+        "Kettlebell Suitcase Deadlift",
+        "Kettlebell Swing",
+        "Reverse Lunge",
+        "Side Plank",
+        "Single-leg Glute Bridge"
       ]
     },
     {
