@@ -64,7 +64,7 @@ Timed sessions: set the clock to 10, 15 or 20 minutes and the list repeats until
 
 | Plan | For |
 |---|---|
-| **Kettlebell Beginner** (2 phases) | Starting from nothing with two light bells (6 kg and 8 kg): deadlift, squat, press, row and carry first, then the swing |
+| **Kettlebell Legs & Arms** (4 phases) | A legs-and-arms course for someone new to kettlebells with two light bells (6 kg and 8 kg): foundations, then swings, then clean and press, then one-arm, double-bell and snatch work. No core accessories |
 | **Kettlebell · Rite of Passage** | Enter the Kettlebell's clean-and-press ladders — the one-bell answer to getting strong rather than just conditioned |
 | **Kettlebell · 10,000 Swing Challenge** | Dan John's month: twenty workouts of 500 swings, with an easy strength lift between sets |
 | **Kettlebell · Armor Building Complex** | 2 cleans, 1 press, 3 front squats — the most copied complex on the internet |

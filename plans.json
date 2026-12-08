@@ -468,68 +468,6 @@
       ]
     },
     {
-      "id": "kettlebell-beginner-1-foundations",
-      "name": "Kettlebell Beginner 1 · Foundations",
-      "summary": "PHASE 1 OF 2 — FOUNDATIONS. A first kettlebell plan for someone starting",
-      "series": "kettlebell-beginner",
-      "phase": 1,
-      "phase_of": 2,
-      "parallel": false,
-      "fallback": false,
-      "days": 3,
-      "weekdays": [
-        "mon",
-        "wed",
-        "fri"
-      ],
-      "file": "plans/kettlebell-beginner-1-foundations.md",
-      "exercises": [
-        "Bird Dog",
-        "Dead Bug",
-        "Kettlebell Box Squat",
-        "Kettlebell Deadlift",
-        "Kettlebell Floor Press",
-        "Kettlebell Glute Bridge",
-        "Kettlebell Half-kneeling Press",
-        "Kettlebell Row",
-        "Kettlebell Suitcase Carry",
-        "Kettlebell Suitcase Deadlift",
-        "Side Plank"
-      ]
-    },
-    {
-      "id": "kettlebell-beginner-2-first-swings",
-      "name": "Kettlebell Beginner 2 · First Swings",
-      "summary": "PHASE 2 OF 2 — FIRST SWINGS. The swing arrives, the squat leaves the chair,",
-      "series": "kettlebell-beginner",
-      "phase": 2,
-      "phase_of": 2,
-      "parallel": false,
-      "fallback": false,
-      "days": 3,
-      "weekdays": [
-        "mon",
-        "wed",
-        "fri"
-      ],
-      "file": "plans/kettlebell-beginner-2-first-swings.md",
-      "exercises": [
-        "Dead Bug",
-        "Goblet Squat",
-        "Kettlebell Dead-stop Swing",
-        "Kettlebell Floor Press",
-        "Kettlebell Press",
-        "Kettlebell Row",
-        "Kettlebell Single-leg Deadlift",
-        "Kettlebell Suitcase Carry",
-        "Kettlebell Suitcase Deadlift",
-        "Kettlebell Swing",
-        "Reverse Lunge",
-        "Side Plank",
-        "Single-leg Glute Bridge"
-      ]
-    },
-    {
       "id": "kettlebell-core-strength",
       "name": "Kettlebell · Core Strength",
       "summary": "KETTLEBELL CORE STRENGTH. Difficulty 2 of 3. Abs, core and back with one",
@@ -555,6 +493,132 @@
         "Kettlebell Side Twist Standing",
         "Kettlebell Straight Leg Reach",
         "Kettlebell Weighted Sit-Up"
+      ]
+    },
+    {
+      "id": "kettlebell-legs-arms-1-foundations",
+      "name": "Kettlebell Legs & Arms 1 · Foundations",
+      "summary": "PHASE 1 OF 4 — FOUNDATIONS. The first step of Kettlebell Legs & Arms, a",
+      "series": "kettlebell-legs-arms",
+      "phase": 1,
+      "phase_of": 4,
+      "parallel": false,
+      "fallback": false,
+      "days": 3,
+      "weekdays": [
+        "mon",
+        "wed",
+        "fri"
+      ],
+      "file": "plans/kettlebell-legs-arms-1-foundations.md",
+      "exercises": [
+        "Goblet Squat",
+        "Kettlebell Box Squat",
+        "Kettlebell Curl",
+        "Kettlebell Deadlift",
+        "Kettlebell Floor Press",
+        "Kettlebell Glute Bridge",
+        "Kettlebell Press",
+        "Kettlebell Row",
+        "Kettlebell Suitcase Deadlift",
+        "Overhead Triceps Extension",
+        "Reverse Lunge",
+        "Single-leg Calf Raise"
+      ]
+    },
+    {
+      "id": "kettlebell-legs-arms-2-first-swings",
+      "name": "Kettlebell Legs & Arms 2 · First Swings",
+      "summary": "PHASE 2 OF 4 — FIRST SWINGS. The swing arrives, the squat leaves the box and the 8 kg takes over",
+      "series": "kettlebell-legs-arms",
+      "phase": 2,
+      "phase_of": 4,
+      "parallel": false,
+      "fallback": false,
+      "days": 3,
+      "weekdays": [
+        "mon",
+        "wed",
+        "fri"
+      ],
+      "file": "plans/kettlebell-legs-arms-2-first-swings.md",
+      "exercises": [
+        "Goblet Squat",
+        "Kettlebell Curl",
+        "Kettlebell Dead-stop Swing",
+        "Kettlebell Floor Press",
+        "Kettlebell Press",
+        "Kettlebell Row",
+        "Kettlebell Single-leg Deadlift",
+        "Kettlebell Suitcase Deadlift",
+        "Kettlebell Swing",
+        "Overhead Triceps Extension",
+        "Reverse Lunge",
+        "Single-leg Glute Bridge"
+      ]
+    },
+    {
+      "id": "kettlebell-legs-arms-3-clean-and-press",
+      "name": "Kettlebell Legs & Arms 3 · Clean & Press",
+      "summary": "PHASE 3 OF 4 — CLEAN & PRESS. The clean brings the bell to the shoulder, and the",
+      "series": "kettlebell-legs-arms",
+      "phase": 3,
+      "phase_of": 4,
+      "parallel": false,
+      "fallback": false,
+      "days": 3,
+      "weekdays": [
+        "mon",
+        "wed",
+        "fri"
+      ],
+      "file": "plans/kettlebell-legs-arms-3-clean-and-press.md",
+      "exercises": [
+        "Bulgarian Split Squat",
+        "Kettlebell Alternating Side Lunge",
+        "Kettlebell Clean",
+        "Kettlebell Clean and Press",
+        "Kettlebell Curl",
+        "Kettlebell Floor Press",
+        "Kettlebell Front Squat",
+        "Kettlebell Push Press",
+        "Kettlebell Row",
+        "Kettlebell Single-leg Deadlift",
+        "Kettlebell Swing",
+        "Overhead Triceps Extension"
+      ]
+    },
+    {
+      "id": "kettlebell-legs-arms-4-strong-and-skilled",
+      "name": "Kettlebell Legs & Arms 4 · Strong & Skilled",
+      "summary": "PHASE 4 OF 4 — STRONG & SKILLED. The advanced end of the course, with the same two light bells.",
+      "series": "kettlebell-legs-arms",
+      "phase": 4,
+      "phase_of": 4,
+      "parallel": false,
+      "fallback": false,
+      "days": 3,
+      "weekdays": [
+        "mon",
+        "wed",
+        "fri"
+      ],
+      "file": "plans/kettlebell-legs-arms-4-strong-and-skilled.md",
+      "exercises": [
+        "Bulgarian Split Squat",
+        "Double Kettlebell Front Squat",
+        "Kettlebell Clean and Press",
+        "Kettlebell Curl",
+        "Kettlebell Front Squat",
+        "Kettlebell One-arm Swing",
+        "Kettlebell Push Press",
+        "Kettlebell Row",
+        "Kettlebell Single-leg Deadlift",
+        "Kettlebell Snatch",
+        "Kettlebell Swing",
+        "Kettlebell Thruster",
+        "Overhead Triceps Extension",
+        "Turkish Get-Up"
       ]
     },
     {
