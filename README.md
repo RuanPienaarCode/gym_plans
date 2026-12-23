@@ -86,7 +86,7 @@ never collide with the programme you are actually running.
 | **Chest · Press & Push** | Four honest chest angles from a home rack with no bench press in it |
 | **Shoulders · Press & Rear Delt** | Press first, raise second — plus a no-pressing shoulder-health day |
 | **Back · Pull & Row** | Rowing volume for the weeks that are all pull-ups and no upper back |
-| **Mobility · Hips, Back & Shoulders** | Every stretching session in one place: a full pass, a desk reset, after the run, and targeted legs, shoulders and back |
+| **Mobility · Hips, Back & Shoulders** | Every stretching session in one place: a full pass, a desk reset, a back-safe warm-up before the run, after the run, and targeted legs, shoulders and back |
 | **Prehab · Back, Hips & Shoulders** | Strength, not stretching, for the usual trouble spots — McGill Big 3, hip abductors for the ITB, rotator cuff |
 
 ### Hands-free

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-08",
+  "updated": "2026-12-23",
   "plans": [
     {
       "id": "9-foundations",
@@ -769,8 +769,9 @@
       "phase_of": null,
       "parallel": false,
       "fallback": false,
-      "days": 6,
+      "days": 7,
       "weekdays": [
+        "any",
         "any",
         "any",
         "any",
@@ -787,14 +788,18 @@
         "Child's Pose",
         "Dead Hang",
         "Diaphragmatic Breathing",
+        "Glute Bridge",
         "Hamstring Stretch",
         "IT Band and Glute Stretch",
         "Inch Worms",
         "Kettlebell Halo",
         "Kneeling Hip Flexor Stretch",
         "Piriformis Stretch",
+        "Prone Press-up",
+        "Recovery Walk",
         "Shoulder Circles",
         "Spinal Twist",
+        "Standing March",
         "World's Greatest Stretch"
       ]
     },

@@ -9,11 +9,12 @@ days automatically and asks nothing of you. These you choose, and they are
 aimed at three specific places: the hips and ITB, the lower back, and the
 shoulders. Those three are where most training histories keep their scars.
 
-SIX SESSIONS, NONE WITH A WEEKDAY. Start whichever one you need from the
+SEVEN SESSIONS, NONE WITH A WEEKDAY. Start whichever one you need from the
 Plans page:
 
 - FULL PASS — twenty minutes, top to bottom.
 - 10-MINUTE RESET — the desk antidote.
+- BEFORE THE RUN · BACK-SAFE — eight minutes to loosen a stiff lower back first.
 - AFTER THE RUN — the ten minutes after a run, while everything is warm.
 - LEGS & HIPS, SHOULDERS & ARMS, BACK & SPINE — targeted, for the day one
   thing in particular is tight.
@@ -68,6 +69,20 @@ This is the one that actually gets done on a weekday evening.
 - Band Pull-Aparts | 1 x 20
 - Dead Hang | 1 x 30s
 - Diaphragmatic Breathing | 1 x 8 slow breaths
+
+## Before the Run · Back-safe (any)
+
+About eight minutes, for days the lower back feels stiff. No bending forward,
+no hanging, short holds only. Stop if pain goes above 3/10, turns sharp or
+travels down a leg, or if an arm tingles. If you do the floor work at home,
+do the walk last so you start the run warm.
+
+- Recovery Walk | 1 x 5 min (easy, getting brisker)
+- Prone Press-up | 1 x 10 (slow, gentle on the shoulder)
+- Glute Bridge | 1 x 10
+- Standing March | 1 x 10/side
+- Kneeling Hip Flexor Stretch | 1 x 30s/side
+- Calf Stretch | 1 x 30s/side
 
 ## After the Run (any)
 
