@@ -161,10 +161,17 @@ first step — a routine six-week check usually isn't one.
 
 Plan and exercise content: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — use it, adapt it, credit it.
 
-Exercise photographs referenced by some plans come from
-[free-exercise-db](https://github.com/yuhonas/free-exercise-db) (public domain),
-[wger](https://wger.de) (CC BY-SA 4.0, videos by Goulart) and
-[Wikimedia Commons](https://commons.wikimedia.org) (CC BY-SA 4.0 and public
-domain — the burpee and kettlebell front squat sequences are by Taco fleur);
-each exercise note credits its own media, and says so in its own body wherever
-the photo shows a near variant rather than the exact movement.
+The CC BY 4.0 licence covers our text. It does not cover the linked photos and
+videos. They come from three places:
+
+- [free-exercise-db](https://github.com/yuhonas/free-exercise-db) photos. That
+  project's exercise data is under the Unlicense. Its photos are different: the
+  project says not to assume they are public domain. We do not know who owns
+  them. We are replacing them.
+- [wger](https://wger.de) photos and videos: CC BY-SA 4.0 (videos by Goulart).
+- [Wikimedia Commons](https://commons.wikimedia.org) photos: CC BY-SA 4.0 and
+  public domain (the burpee and kettlebell front squat sequences are by Taco
+  fleur).
+
+Notes that use wger or Wikimedia media credit it. A note also says so where the
+photo shows a near variant rather than the exact movement.
